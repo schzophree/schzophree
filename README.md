@@ -12,7 +12,6 @@
 
 - 🐧 Ngoprek Arch, Mint, Kali, sama OpenWrt
 - 🎨 Desain grafis dan sesekali bikin musik
-- 🇯🇵 Japan Culture Lovers, 日本語勉強中
 
 ## 🛠️ Tech stack
 
